@@ -1,0 +1,26 @@
+LOGO "DORADZTWO DLA OSP" – KTÓRY PLIK DO CZEGO
+
+01_Facebook
+  FB_zdjecie_w_tle_1640x624.jpg      -> zdjęcie w tle (okładka) na Facebooka – wgraj ten
+  FB_zdjecie_w_tle_3280x1248_HQ.jpg  -> to samo w 2x większej rozdzielczości (ostrzejsze na dużych ekranach)
+  FB_zdjecie_profilowe_2048x2048.png -> zdjęcie profilowe (okrągły znak) – FB sam przytnie do koła
+  FB_zdjecie_profilowe_1080x1080.jpg -> to samo, mniejszy plik (Instagram, Messenger, WhatsApp)
+
+02_Logo_kolor  (PNG z przezroczystym tłem, 300 dpi)
+  logo_poziome_kolor_przezroczyste.png -> główne logo: wizytówki, ulotki, strona www, prezentacje, pismo firmowe
+  logo_poziome_kolor_czarne_tlo.jpg    -> logo na czarnym tle (np. roll-up, baner)
+  logo_poziome_kolor_biale_tlo.jpg     -> logo na białym tle (dokumenty Word, e-mail)
+  znak_kask_kolor_przezroczysty.png    -> sam znak (kask + §): czapki, kubki, naklejki, haft na piersi koszulki
+  znak_okragly_przezroczysty_2048.png  -> okrągła pieczęć: naklejki, przypinki, awatar
+
+03_Logo_czarno-biale_do_tloczenia  (WEKTOR – dowolne powiększenie bez utraty jakości)
+  *.svg / *.pdf / *.eps -> wyślij GRAFIKOWI / DRUKARNI: tłoczenie, grawer laserowy, długopisy,
+                           albumy, pieczątki, sitodruk i haft na koszulkach/czapkach (1 kolor)
+  *_czarne -> na jasne materiały      *_biale -> na ciemne materiały (np. czarna koszulka)
+  logo_poziome_* -> pełne logo z napisem    znak_kask_* -> sam znak (małe przedmioty: długopis, pendrive)
+  *.png -> te same wersje jako obraz z przezroczystym tłem
+
+WSKAZÓWKI DLA GRAFIKA
+  - Kolorowe logo ma gradienty i połysk (efekt 3D) – drukuje się je z PNG (cyfrowo, DTF, offset).
+  - Do tłoczenia, graweru, haftu i sitodruku używać wersji wektorowej z folderu 03.
+  - Kolory orientacyjne: czerwień ok. #D21F1F, złoto ok. #C9A04E, czerń #0D0D0D.
